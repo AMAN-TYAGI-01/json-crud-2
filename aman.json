@@ -1,0 +1,38 @@
+{
+    "student":[{
+      "name":"ROHIT",
+      "class":10,
+      "roll":123,
+      "sub":"math"
+      
+  
+    },
+    {
+      "name":"VIRAT",
+      "class":10,
+      "roll":123,
+      "sub":"math"
+    },
+    {
+      "name":"GIL",
+      "class":10,
+      "roll":123,
+      "sub":"math"
+   
+      
+  
+    },
+    {
+      "name":"YUVRAJ",
+      "class":10,
+      "roll":123,
+      "sub":"math"
+    
+      
+  
+    }
+    
+    
+
+  ]
+  }

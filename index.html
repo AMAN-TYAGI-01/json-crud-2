@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        async function mydisplay(){
+            let myObj=await fetch("http://localhost:3000/student");
+            let myData=await myObj.json();
+            let Table=`<table border =2px solid>
+                <tr>
+                    <th>name</th>
+                    <th>class</th>
+                    <th>roll</th>
+                    <th>sub</th>
+                    </tr>`
+
+                        myData.map((key)=>{
+                            Table+=`<tr>
+                                <td>${key.name}</td>
+                                <td>${key.class}</td>
+                                <td>${key.roll}</td>
+                                <td>${key.sub}</td>
+                                
+                                
+                                </tr>;
+                                `
+                        })
+                        Table+=`</table>`;
+                        document.getElementById("demo").innerHTML=Table;
+        }
+    </script>
+</head>
+<body>
+    <button onclick="mydisplay()">show data</button>
+<hr/>
+<h1 id="demo"></h1>
+    <script src="/script.js"></script>
+</body>
+</html>
